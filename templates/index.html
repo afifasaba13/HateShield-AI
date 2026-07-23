@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HateShield AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🛡 HateShield AI
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/dataset">Dataset</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <h1>AI-Powered Hate Speech Detection</h1>
+
+        <p>
+            Analyze text using Machine Learning and Natural Language Processing
+            to identify Hate Speech, Offensive Language and Neutral content.
+        </p>
+
+    </section>
+
+    <!-- Main Container -->
+
+    <div class="container">
+
+        <!-- Left Card -->
+
+        <div class="card">
+
+            <h2>Analyze Text</h2>
+
+            <textarea
+                id="text-input"
+                placeholder="Type or paste text here..."></textarea>
+
+            <div class="bottom-row">
+
+                <span id="char-count">
+                    Characters : 0
+                </span>
+
+            </div>
+
+            <div class="button-group">
+
+                <button id="predict-btn">
+
+                    🔍 Analyze Text
+
+                </button>
+
+                <button id="clear-btn">
+
+                    🗑 Clear
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Right Card -->
+
+        <div class="card">
+
+            <h2>Prediction</h2>
+
+            <div id="result">
+
+                <p class="placeholder">
+
+                    Your prediction will appear here.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            Built using Python • Flask • Machine Learning • TF-IDF • Logistic Regression
+
+        </p>
+
+        <p>
+
+            © 2026 HateShield AI
+
+        </p>
+
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
